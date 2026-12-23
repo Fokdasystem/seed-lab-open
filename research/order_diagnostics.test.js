@@ -1,0 +1,11 @@
+'use strict';
+const a=require('node:assert/strict'),{rng,shuffled,statistics,testOrder}=require('./order_diagnostics');
+const x=Array.from({length:40},(_,i)=>i%5),y=x.map(v=>36-v),copy=x.slice();
+a.deepEqual(statistics(x),statistics(y));
+a.deepEqual(testOrder(x,'test'),testOrder(y,'test'));a.deepEqual(x,copy);
+const z=shuffled(x,rng('shuffle'));a.deepEqual(z.slice().sort(),x.slice().sort());
+a.deepEqual(testOrder(Array(20).fill(0),'constant').p,[1,1,1]);
+a.equal(statistics([...Array(20).fill(0),...Array(20).fill(1)])[2],40);
+a.throws(()=>testOrder([0,1],'short'));a.throws(()=>testOrder(Array(20).fill(0),'bad',0));a.throws(()=>statistics(Array(20)));a.throws(()=>shuffled(x,()=>-1));a.throws(()=>rng('x')(0));
+const next=rng('repeat'),next2=rng('repeat');for(let i=0;i<100;i++)a.equal(next(37),next2(37));
+console.log('Order diagnostics PASS');

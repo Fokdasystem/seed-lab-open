@@ -1,0 +1,13 @@
+{
+  "name": "seed-lab-open",
+  "version": "0.1.0-preview.1",
+  "private": true,
+  "description": "Categorical randomness research diagnostics",
+  "license": "MIT",
+  "scripts": {
+    "test": "node run-tests.cjs"
+  },
+  "engines": {
+    "node": ">=22"
+  }
+}
