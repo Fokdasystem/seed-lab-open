@@ -1,0 +1,425 @@
+{
+  "status": "existing pilot results; not independently rerun",
+  "rows": [
+    {
+      "n": 120,
+      "mode": "null",
+      "effect": 0,
+      "trials": 150,
+      "chi": 3,
+      "repeat": 1,
+      "lag": 7,
+      "anyCurrent": 11,
+      "globalHolmAny": 6,
+      "wilson95": [
+        0.018459160602074795,
+        0.08451346421655444
+      ]
+    },
+    {
+      "n": 120,
+      "mode": "bias",
+      "effect": 0.01,
+      "trials": 150,
+      "chi": 1,
+      "repeat": 2,
+      "lag": 9,
+      "anyCurrent": 11,
+      "globalHolmAny": 8,
+      "wilson95": [
+        0.02726953992019432,
+        0.10170387838195291
+      ]
+    },
+    {
+      "n": 120,
+      "mode": "bias",
+      "effect": 0.02,
+      "trials": 150,
+      "chi": 6,
+      "repeat": 1,
+      "lag": 3,
+      "anyCurrent": 10,
+      "globalHolmAny": 8,
+      "wilson95": [
+        0.02726953992019432,
+        0.10170387838195291
+      ]
+    },
+    {
+      "n": 120,
+      "mode": "bias",
+      "effect": 0.05,
+      "trials": 150,
+      "chi": 27,
+      "repeat": 5,
+      "lag": 17,
+      "anyCurrent": 35,
+      "globalHolmAny": 28,
+      "wilson95": [
+        0.13242415483319286,
+        0.2565571983041343
+      ]
+    },
+    {
+      "n": 120,
+      "mode": "copy",
+      "effect": 0.01,
+      "trials": 150,
+      "chi": 3,
+      "repeat": 7,
+      "lag": 10,
+      "anyCurrent": 18,
+      "globalHolmAny": 8,
+      "wilson95": [
+        0.02726953992019432,
+        0.10170387838195291
+      ]
+    },
+    {
+      "n": 120,
+      "mode": "copy",
+      "effect": 0.02,
+      "trials": 150,
+      "chi": 9,
+      "repeat": 33,
+      "lag": 10,
+      "anyCurrent": 41,
+      "globalHolmAny": 35,
+      "wilson95": [
+        0.1728263151139744,
+        0.3071578152156657
+      ]
+    },
+    {
+      "n": 120,
+      "mode": "copy",
+      "effect": 0.05,
+      "trials": 150,
+      "chi": 20,
+      "repeat": 95,
+      "lag": 45,
+      "anyCurrent": 98,
+      "globalHolmAny": 88,
+      "wilson95": [
+        0.5066585675662285,
+        0.6623465900766385
+      ]
+    },
+    {
+      "n": 500,
+      "mode": "null",
+      "effect": 0,
+      "trials": 150,
+      "chi": 2,
+      "repeat": 3,
+      "lag": 6,
+      "anyCurrent": 10,
+      "globalHolmAny": 3,
+      "wilson95": [
+        0.006824751322967643,
+        0.05714668327038461
+      ]
+    },
+    {
+      "n": 500,
+      "mode": "bias",
+      "effect": 0.01,
+      "trials": 150,
+      "chi": 6,
+      "repeat": 1,
+      "lag": 10,
+      "anyCurrent": 16,
+      "globalHolmAny": 9,
+      "wilson95": [
+        0.03188404420920587,
+        0.11008977083470034
+      ]
+    },
+    {
+      "n": 500,
+      "mode": "bias",
+      "effect": 0.02,
+      "trials": 150,
+      "chi": 26,
+      "repeat": 2,
+      "lag": 8,
+      "anyCurrent": 32,
+      "globalHolmAny": 19,
+      "wilson95": [
+        0.08261129487936134,
+        0.18936648758213484
+      ]
+    },
+    {
+      "n": 500,
+      "mode": "bias",
+      "effect": 0.05,
+      "trials": 150,
+      "chi": 132,
+      "repeat": 16,
+      "lag": 32,
+      "anyCurrent": 136,
+      "globalHolmAny": 131,
+      "wilson95": [
+        0.8106335124178651,
+        0.9173887051206385
+      ]
+    },
+    {
+      "n": 500,
+      "mode": "copy",
+      "effect": 0.01,
+      "trials": 150,
+      "chi": 4,
+      "repeat": 43,
+      "lag": 16,
+      "anyCurrent": 50,
+      "globalHolmAny": 38,
+      "wilson95": [
+        0.19049122729084675,
+        0.3284940932640704
+      ]
+    },
+    {
+      "n": 500,
+      "mode": "copy",
+      "effect": 0.02,
+      "trials": 150,
+      "chi": 8,
+      "repeat": 79,
+      "lag": 40,
+      "anyCurrent": 87,
+      "globalHolmAny": 76,
+      "wilson95": [
+        0.4274971666880781,
+        0.5855032300536811
+      ]
+    },
+    {
+      "n": 500,
+      "mode": "copy",
+      "effect": 0.05,
+      "trials": 150,
+      "chi": 15,
+      "repeat": 150,
+      "lag": 150,
+      "anyCurrent": 150,
+      "globalHolmAny": 150,
+      "wilson95": [
+        0.9750297556319246,
+        0.9999999999999999
+      ]
+    },
+    {
+      "n": 1000,
+      "mode": "null",
+      "effect": 0,
+      "trials": 40,
+      "chi": 3,
+      "repeat": 1,
+      "lag": 0,
+      "anyCurrent": 4,
+      "globalHolmAny": 3,
+      "wilson95": [
+        0.025836025774588905,
+        0.19864233524310101
+      ]
+    },
+    {
+      "n": 1000,
+      "mode": "bias",
+      "effect": 0.01,
+      "trials": 40,
+      "chi": 3,
+      "repeat": 2,
+      "lag": 2,
+      "anyCurrent": 7,
+      "globalHolmAny": 4,
+      "wilson95": [
+        0.03957952868260732,
+        0.23051775227521848
+      ]
+    },
+    {
+      "n": 1000,
+      "mode": "bias",
+      "effect": 0.02,
+      "trials": 40,
+      "chi": 22,
+      "repeat": 3,
+      "lag": 1,
+      "anyCurrent": 22,
+      "globalHolmAny": 17,
+      "wilson95": [
+        0.2850939255995071,
+        0.5780493145800853
+      ]
+    },
+    {
+      "n": 1000,
+      "mode": "bias",
+      "effect": 0.05,
+      "trials": 40,
+      "chi": 40,
+      "repeat": 6,
+      "lag": 9,
+      "anyCurrent": 40,
+      "globalHolmAny": 39,
+      "wilson95": [
+        0.8711863103652634,
+        0.9955731684973185
+      ]
+    },
+    {
+      "n": 1000,
+      "mode": "copy",
+      "effect": 0.01,
+      "trials": 40,
+      "chi": 0,
+      "repeat": 14,
+      "lag": 6,
+      "anyCurrent": 16,
+      "globalHolmAny": 11,
+      "wilson95": [
+        0.16108016247667578,
+        0.4283495580621013
+      ]
+    },
+    {
+      "n": 1000,
+      "mode": "copy",
+      "effect": 0.02,
+      "trials": 40,
+      "chi": 4,
+      "repeat": 37,
+      "lag": 27,
+      "anyCurrent": 37,
+      "globalHolmAny": 37,
+      "wilson95": [
+        0.8013576647568991,
+        0.9741639742254112
+      ]
+    },
+    {
+      "n": 1000,
+      "mode": "copy",
+      "effect": 0.05,
+      "trials": 40,
+      "chi": 8,
+      "repeat": 40,
+      "lag": 40,
+      "anyCurrent": 40,
+      "globalHolmAny": 40,
+      "wilson95": [
+        0.912378398802718,
+        1
+      ]
+    },
+    {
+      "n": 2000,
+      "mode": "null",
+      "effect": 0,
+      "trials": 40,
+      "chi": 1,
+      "repeat": 1,
+      "lag": 2,
+      "anyCurrent": 4,
+      "globalHolmAny": 2,
+      "wilson95": [
+        0.013820667386148802,
+        0.16503877369140524
+      ]
+    },
+    {
+      "n": 2000,
+      "mode": "bias",
+      "effect": 0.01,
+      "trials": 40,
+      "chi": 2,
+      "repeat": 1,
+      "lag": 2,
+      "anyCurrent": 5,
+      "globalHolmAny": 5,
+      "wilson95": [
+        0.05459500250945523,
+        0.26112119838850645
+      ]
+    },
+    {
+      "n": 2000,
+      "mode": "bias",
+      "effect": 0.02,
+      "trials": 40,
+      "chi": 22,
+      "repeat": 1,
+      "lag": 4,
+      "anyCurrent": 23,
+      "globalHolmAny": 20,
+      "wilson95": [
+        0.3519952693346575,
+        0.6480047306653425
+      ]
+    },
+    {
+      "n": 2000,
+      "mode": "bias",
+      "effect": 0.05,
+      "trials": 40,
+      "chi": 40,
+      "repeat": 4,
+      "lag": 12,
+      "anyCurrent": 40,
+      "globalHolmAny": 40,
+      "wilson95": [
+        0.912378398802718,
+        1
+      ]
+    },
+    {
+      "n": 2000,
+      "mode": "copy",
+      "effect": 0.01,
+      "trials": 40,
+      "chi": 0,
+      "repeat": 31,
+      "lag": 15,
+      "anyCurrent": 32,
+      "globalHolmAny": 28,
+      "wilson95": [
+        0.545699811818555,
+        0.8192515477025322
+      ]
+    },
+    {
+      "n": 2000,
+      "mode": "copy",
+      "effect": 0.02,
+      "trials": 40,
+      "chi": 6,
+      "repeat": 39,
+      "lag": 38,
+      "anyCurrent": 39,
+      "globalHolmAny": 39,
+      "wilson95": [
+        0.8711863103652634,
+        0.9955731684973185
+      ]
+    },
+    {
+      "n": 2000,
+      "mode": "copy",
+      "effect": 0.05,
+      "trials": 40,
+      "chi": 7,
+      "repeat": 40,
+      "lag": 40,
+      "anyCurrent": 40,
+      "globalHolmAny": 40,
+      "wilson95": [
+        0.912378398802718,
+        1
+      ]
+    }
+  ]
+}

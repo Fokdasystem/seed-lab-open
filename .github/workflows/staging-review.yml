@@ -23,9 +23,10 @@ jobs:
       - name: Verify source hashes and exact tracked paths
         run: |
           set -eu
-          sha256sum -c SHA256SUMS.txt
-          python3 -c "from pathlib import Path; import subprocess,re; rows=Path('SHA256SUMS.txt').read_text(encoding='ascii').splitlines(); assert all(re.fullmatch(r'[0-9a-f]{64}  (research/[a-z_]+(?:[.]test)?[.]js|run-tests[.]cjs)',r) for r in rows); sources={r.split('  ',1)[1] for r in rows}; expected=sources|{'README.md','CONTRIBUTING.md','SECURITY.md','LICENSE','NOTICE.md','CHANGELOG.md','package.json','SHA256SUMS.txt','.github/workflows/staging-review.yml'}; actual=set(subprocess.check_output(['git','ls-files','-z']).decode().split('\0')[:-1]); assert len(rows)==len(sources)==32 and len(expected)==41 and actual==expected; assert all(Path(p).is_file() and not Path(p).is_symlink() for p in actual); print('PREVIEW EXACT TREE PASS: 41 tracked files')"
+          python3 tools/validate_release.py
           npm test
+          node --check docs/science/seedlab-sl21b-validation.cjs
+          node --check docs/science/seedlab-sl21c-validation.cjs
       - name: Scan tracked files and reachable Git history
         run: |
           set -eu
